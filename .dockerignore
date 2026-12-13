@@ -1,0 +1,14 @@
+.venv/
+venv/
+frontend/node_modules/
+frontend/dist/
+.env
+.local_data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+tests/
+*.md
+!domain_packs/**/*.md
+!README.md

@@ -1,0 +1,110 @@
+# Mock Enrolled 7/12 Land & Policy Registry (`MOCK_POLICIES.md`)
+
+Write the JSON array below to `domain_packs/pmfby_agri/mock_policies.json` for `mcp_servers/policy_registry_mcp.py`.
+
+```json
+[
+  {
+    "farmer_id": "FRM-MH-1001",
+    "farmer_name": "Ramesh Deshmukh",
+    "phone": "+91-98XXXX1001",
+    "district": "Nashik",
+    "taluka": "Niphad",
+    "village": "Pimpalgaon Baswant",
+    "plot_number": "Gat #42",
+    "survey_7_12": "7/12 #42",
+    "enrolled_crop": "Grapes",
+    "season": "Rabi 2026",
+    "sum_insured_inr": 240000,
+    "plot_lat": 20.165,
+    "plot_lon": 74.005,
+    "policy_status": "ACTIVE",
+    "policy_number": "PMFBY-MH-NSK-2026-4201"
+  },
+  {
+    "farmer_id": "FRM-MH-1002",
+    "farmer_name": "Suresh Patil",
+    "phone": "+91-98XXXX1002",
+    "district": "Nashik",
+    "taluka": "Sinnar",
+    "village": "Musalgaon",
+    "plot_number": "Gat #118",
+    "survey_7_12": "7/12 #118",
+    "enrolled_crop": "Onion",
+    "season": "Rabi 2026",
+    "sum_insured_inr": 150000,
+    "plot_lat": 19.845,
+    "plot_lon": 73.998,
+    "policy_status": "ACTIVE",
+    "policy_number": "PMFBY-MH-NSK-2026-1180"
+  },
+  {
+    "farmer_id": "FRM-MH-1003",
+    "farmer_name": "Sunita Jadhav",
+    "phone": "+91-98XXXX1003",
+    "district": "Pune",
+    "taluka": "Junnar",
+    "village": "Narayangaon",
+    "plot_number": "Gat #75",
+    "survey_7_12": "7/12 #75",
+    "enrolled_crop": "Tomato",
+    "season": "Kharif 2026",
+    "sum_insured_inr": 120000,
+    "plot_lat": 19.118,
+    "plot_lon": 73.972,
+    "policy_status": "ACTIVE",
+    "policy_number": "PMFBY-MH-PUN-2026-7502"
+  },
+  {
+    "farmer_id": "FRM-MH-1004",
+    "farmer_name": "Vitthal Shinde",
+    "phone": "+91-98XXXX1004",
+    "district": "Nashik",
+    "taluka": "Niphad",
+    "village": "Ozar",
+    "plot_number": "Gat #19",
+    "survey_7_12": "7/12 #19",
+    "enrolled_crop": "Wheat",
+    "season": "Rabi 2026",
+    "sum_insured_inr": 95000,
+    "plot_lat": 20.158,
+    "plot_lon": 74.012,
+    "policy_status": "ACTIVE",
+    "policy_number": "PMFBY-MH-NSK-2026-1904"
+  },
+  {
+    "farmer_id": "FRM-MH-1005",
+    "farmer_name": "Ganesh Pawar",
+    "phone": "+91-98XXXX1005",
+    "district": "Solapur",
+    "taluka": "Barshi",
+    "village": "Vairag",
+    "plot_number": "Gat #304",
+    "survey_7_12": "7/12 #304",
+    "enrolled_crop": "Soybean",
+    "season": "Kharif 2026",
+    "sum_insured_inr": 110000,
+    "plot_lat": 18.062,
+    "plot_lon": 75.798,
+    "policy_status": "ACTIVE",
+    "policy_number": "PMFBY-MH-SOL-2026-3041"
+  },
+  {
+    "farmer_id": "FRM-MH-1006",
+    "farmer_name": "Meera Kulkarni",
+    "phone": "+91-98XXXX1006",
+    "district": "Satara",
+    "taluka": "Wai",
+    "village": "Panchgani Road",
+    "plot_number": "Gat #88",
+    "survey_7_12": "7/12 #88",
+    "enrolled_crop": "Sugarcane",
+    "season": "Kharif 2026",
+    "sum_insured_inr": 210000,
+    "plot_lat": 17.951,
+    "plot_lon": 73.89,
+    "policy_status": "ACTIVE",
+    "policy_number": "PMFBY-MH-SAT-2026-8801"
+  }
+]
+```
